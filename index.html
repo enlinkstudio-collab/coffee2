@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Café Soleil</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Noto+Sans+JP&display=swap');
+    body { margin:0; font-family:'Noto Sans JP',sans-serif; background:#fdfbf7; color:#333; }
+    header { background:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat; color:white; text-align:center; padding:120px 20px; }
+    header h1 { font-family:'Playfair Display',serif; font-size:3em; margin:0; }
+    header p { font-size:1.2em; margin-top:10px; }
+    nav { text-align:center; background:#6b4f4f; padding:10px; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+    section { max-width:900px; margin:60px auto; padding:0 20px; }
+    h2 { font-family:'Playfair Display',serif; text-align:center; font-size:2em; margin-bottom:20px; }
+    .menu-preview { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; }
+    .menu-item { text-align:center; flex:1 1 250px; }
+    .menu-item img { width:100%; max-width:250px; border-radius:12px; margin-bottom:10px; }
+    .btn { display:inline-block; margin-top:20px; padding:10px 20px; background:#6b4f4f; color:white; border-radius:6px; text-decoration:none; }
+    footer { background:#6b4f4f; color:white; text-align:center; padding:20px; margin-top:60px; font-size:0.9em; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Café Soleil</h1>
+    <p>年中無休｜ミルクたっぷりカフェオレと、こだわりのスペシャリティコーヒー</p>
+  </header>
+
+  <nav>
+    <a href="index.html">ホーム</a>
+    <a href="menu.html">メニュー</a>
+  </nav>
+
+  <section>
+    <h2>About Us</h2>
+    <p>ゆったりと流れる時間と香り高いコーヒーをお届けする小さなカフェ。<br>
+    一杯ずつ丁寧にドリップし、素材の個性を最大限に引き出します。</p>
+  </section>
+
+  <section>
+    <h2>Popular Menu</h2>
+    <div class="menu-preview">
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" alt="カフェオレ">
+        <p><strong>カフェオレ</strong><br>やさしい甘さとまろやかさ</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=600&q=80" alt="スペシャリティコーヒー">
+        <p><strong>スペシャリティコーヒー</strong><br>豆と抽出にこだわった一杯</p>
+      </div>
+    </div>
+    <p style="text-align:center;">
+      <a class="btn" href="menu.html">詳しいメニューを見る</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Café Soleil｜Instagram: @cafesoleil</p>
+  </footer>
+</body>
+</html>
